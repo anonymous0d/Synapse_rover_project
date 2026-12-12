@@ -79,3 +79,4 @@ This is an experimental robotics project. Test in a controlled environment and v
 <p align="center">
   <b>ENGINEERED TO EXPLORE. BUILT TO THINK. 🚀</b>
 </p>
+ _________________yeah i used a little ai for the thing but trust me it is a good experience when you write code yourself then you get tired so ai gets to work, but you dont like that so you code it by yourself anywayys....
